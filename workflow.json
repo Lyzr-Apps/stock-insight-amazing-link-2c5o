@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "indian_market_analyst",
+      "type": "Agent",
+      "label": "Indian Market Analyst",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "indian_market_analyst"
+    },
+    {
+      "source": "indian_market_analyst",
+      "target": "output_node"
+    }
+  ]
+}

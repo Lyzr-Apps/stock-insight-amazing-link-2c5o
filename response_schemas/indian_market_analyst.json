@@ -1,0 +1,106 @@
+{
+  "agent_name": "Indian Market Analyst",
+  "agent_id": "699fcded1b9c208ae66312c7",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "market_overview": {
+      "type": "object",
+      "properties": {
+        "nifty_trend": { "type": "string" },
+        "sensex_trend": { "type": "string" },
+        "market_sentiment": { "type": "string" },
+        "fii_dii_activity": { "type": "string" },
+        "key_news": { "type": "string" }
+      },
+      "required": ["nifty_trend", "sensex_trend", "market_sentiment", "fii_dii_activity", "key_news"]
+    },
+    "intraday_picks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stock_name": { "type": "string" },
+          "symbol": { "type": "string" },
+          "sector": { "type": "string" },
+          "current_price": { "type": "string" },
+          "target_price": { "type": "string" },
+          "stop_loss": { "type": "string" },
+          "risk_level": { "type": "string" },
+          "current_impact_reason": { "type": "string" },
+          "future_trend_reason": { "type": "string" },
+          "seasonal_trend": { "type": "string" }
+        },
+        "required": ["stock_name", "symbol", "sector", "current_price", "target_price", "stop_loss", "risk_level", "current_impact_reason", "future_trend_reason", "seasonal_trend"]
+      }
+    },
+    "short_term_picks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stock_name": { "type": "string" },
+          "symbol": { "type": "string" },
+          "sector": { "type": "string" },
+          "current_price": { "type": "string" },
+          "target_price": { "type": "string" },
+          "stop_loss": { "type": "string" },
+          "risk_level": { "type": "string" },
+          "investment_horizon": { "type": "string" },
+          "current_impact_reason": { "type": "string" },
+          "future_trend_reason": { "type": "string" },
+          "seasonal_trend": { "type": "string" }
+        },
+        "required": ["stock_name", "symbol", "sector", "current_price", "target_price", "stop_loss", "risk_level", "investment_horizon", "current_impact_reason", "future_trend_reason", "seasonal_trend"]
+      }
+    },
+    "long_term_picks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stock_name": { "type": "string" },
+          "symbol": { "type": "string" },
+          "sector": { "type": "string" },
+          "current_price": { "type": "string" },
+          "target_price": { "type": "string" },
+          "stop_loss": { "type": "string" },
+          "risk_level": { "type": "string" },
+          "investment_horizon": { "type": "string" },
+          "current_impact_reason": { "type": "string" },
+          "future_trend_reason": { "type": "string" },
+          "seasonal_trend": { "type": "string" },
+          "fundamental_strength": { "type": "string" }
+        },
+        "required": ["stock_name", "symbol", "sector", "current_price", "target_price", "stop_loss", "risk_level", "investment_horizon", "current_impact_reason", "future_trend_reason", "seasonal_trend", "fundamental_strength"]
+      }
+    },
+    "gold_analysis": {
+      "type": "object",
+      "properties": {
+        "current_price": { "type": "string" },
+        "price_trend": { "type": "string" },
+        "key_drivers": { "type": "string" },
+        "current_impact_reason": { "type": "string" },
+        "future_trend_reason": { "type": "string" },
+        "investment_recommendation": { "type": "string" }
+      },
+      "required": ["current_price", "price_trend", "key_drivers", "current_impact_reason", "future_trend_reason", "investment_recommendation"]
+    },
+    "silver_analysis": {
+      "type": "object",
+      "properties": {
+        "current_price": { "type": "string" },
+        "price_trend": { "type": "string" },
+        "key_drivers": { "type": "string" },
+        "current_impact_reason": { "type": "string" },
+        "future_trend_reason": { "type": "string" },
+        "investment_recommendation": { "type": "string" }
+      },
+      "required": ["current_price", "price_trend", "key_drivers", "current_impact_reason", "future_trend_reason", "investment_recommendation"]
+    },
+    "disclaimer": { "type": "string" },
+    "analysis_timestamp": { "type": "string" }
+  }
+}

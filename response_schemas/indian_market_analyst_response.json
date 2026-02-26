@@ -1,0 +1,152 @@
+{
+  "agent_name": "Indian Market Analyst",
+  "agent_id": "699fcded1b9c208ae66312c7",
+  "description": "Comprehensive Indian stock market and precious metals analyst that provides real-time analysis of stocks for intraday, short-term, and long-term investments, plus gold and silver trends",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_overview": {
+      "nifty_trend": "string",
+      "sensex_trend": "string",
+      "market_sentiment": "string",
+      "fii_dii_activity": "string",
+      "key_news": "string"
+    },
+    "intraday_picks": [
+      {
+        "stock_name": "string",
+        "symbol": "string",
+        "sector": "string",
+        "current_price": "string",
+        "target_price": "string",
+        "stop_loss": "string",
+        "risk_level": "string",
+        "current_impact_reason": "string",
+        "future_trend_reason": "string",
+        "seasonal_trend": "string"
+      }
+    ],
+    "short_term_picks": [
+      {
+        "stock_name": "string",
+        "symbol": "string",
+        "sector": "string",
+        "current_price": "string",
+        "target_price": "string",
+        "stop_loss": "string",
+        "risk_level": "string",
+        "investment_horizon": "string",
+        "current_impact_reason": "string",
+        "future_trend_reason": "string",
+        "seasonal_trend": "string"
+      }
+    ],
+    "long_term_picks": [
+      {
+        "stock_name": "string",
+        "symbol": "string",
+        "sector": "string",
+        "current_price": "string",
+        "target_price": "string",
+        "stop_loss": "string",
+        "risk_level": "string",
+        "investment_horizon": "string",
+        "current_impact_reason": "string",
+        "future_trend_reason": "string",
+        "seasonal_trend": "string",
+        "fundamental_strength": "string"
+      }
+    ],
+    "gold_analysis": {
+      "current_price": "string",
+      "price_trend": "string",
+      "key_drivers": "string",
+      "current_impact_reason": "string",
+      "future_trend_reason": "string",
+      "investment_recommendation": "string"
+    },
+    "silver_analysis": {
+      "current_price": "string",
+      "price_trend": "string",
+      "key_drivers": "string",
+      "current_impact_reason": "string",
+      "future_trend_reason": "string",
+      "investment_recommendation": "string"
+    },
+    "disclaimer": "string",
+    "analysis_timestamp": "string"
+  },
+  "example_response": {
+    "market_overview": {
+      "nifty_trend": "sample string",
+      "sensex_trend": "sample string",
+      "market_sentiment": "sample string",
+      "fii_dii_activity": "sample string",
+      "key_news": "sample string"
+    },
+    "intraday_picks": [
+      {
+        "stock_name": "sample string",
+        "symbol": "sample string",
+        "sector": "sample string",
+        "current_price": "sample string",
+        "target_price": "sample string",
+        "stop_loss": "sample string",
+        "risk_level": "sample string",
+        "current_impact_reason": "sample string",
+        "future_trend_reason": "sample string",
+        "seasonal_trend": "sample string"
+      }
+    ],
+    "short_term_picks": [
+      {
+        "stock_name": "sample string",
+        "symbol": "sample string",
+        "sector": "sample string",
+        "current_price": "sample string",
+        "target_price": "sample string",
+        "stop_loss": "sample string",
+        "risk_level": "sample string",
+        "investment_horizon": "sample string",
+        "current_impact_reason": "sample string",
+        "future_trend_reason": "sample string",
+        "seasonal_trend": "sample string"
+      }
+    ],
+    "long_term_picks": [
+      {
+        "stock_name": "sample string",
+        "symbol": "sample string",
+        "sector": "sample string",
+        "current_price": "sample string",
+        "target_price": "sample string",
+        "stop_loss": "sample string",
+        "risk_level": "sample string",
+        "investment_horizon": "sample string",
+        "current_impact_reason": "sample string",
+        "future_trend_reason": "sample string",
+        "seasonal_trend": "sample string",
+        "fundamental_strength": "sample string"
+      }
+    ],
+    "gold_analysis": {
+      "current_price": "sample string",
+      "price_trend": "sample string",
+      "key_drivers": "sample string",
+      "current_impact_reason": "sample string",
+      "future_trend_reason": "sample string",
+      "investment_recommendation": "sample string"
+    },
+    "silver_analysis": {
+      "current_price": "sample string",
+      "price_trend": "sample string",
+      "key_drivers": "sample string",
+      "current_impact_reason": "sample string",
+      "future_trend_reason": "sample string",
+      "investment_recommendation": "sample string"
+    },
+    "disclaimer": "sample string",
+    "analysis_timestamp": "sample string"
+  }
+}
